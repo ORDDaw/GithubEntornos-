@@ -1,0 +1,9 @@
+Para Entornos he elegido un diagrama de clases porque recuedo que me gusto 
+crear los monigotes.
+
+Para BBDD he usado un script de un examen que me salio muy bien.
+
+Para LM he escogido una practica que me llevo mucho tiempo y esfuerzo pero 
+termine orgulloso.
+
+Para AMPSIS es una practica de GitHub que es lo que vamos a utilizar en esta. 
